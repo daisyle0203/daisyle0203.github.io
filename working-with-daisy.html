@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working with Daisy Le</title>
+<meta name="claude:search" content="A personal README, also called a working-with-me guide or user manual, for Daisy Le, Software Engineer at Livefront. It covers how to work with her, what drives her, her values and strengths, and where friction shows up. Soft lavender page with pink and sky-blue glows and frosted white cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one soft lavender field with pink and blue glows; frosted white cards in rows under light uppercase headings. Single light theme by choice. */
+:root{
+  color-scheme:light;
+  --mist:#e9e6f6; --lilac:#a99fe0; --pink:#f25fa8; --sky:#8ec5ee; --ink:#26243a; --soft:#5d5a78;
+  --card:rgba(255,255,255,.72); --line:rgba(38,36,58,.12);
+  --display:"Outfit","Avenir Next","Segoe UI",sans-serif; --body:"Manrope","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--mist)}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;position:relative;overflow-x:hidden}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{text-wrap:balance}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px;position:relative}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.glow{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+.g1{width:520px;height:520px;left:-140px;top:-60px;background:radial-gradient(circle,var(--pink) 0%,rgba(242,95,168,0) 68%);opacity:.55}
+.g2{width:560px;height:560px;right:-180px;top:120px;background:radial-gradient(circle,var(--sky) 0%,rgba(142,197,238,0) 68%);opacity:.6}
+.g3{width:620px;height:620px;left:20%;top:1300px;background:radial-gradient(circle,var(--lilac) 0%,rgba(169,159,224,0) 68%);opacity:.4}
+.hero{padding:72px 0 40px}
+.hero h1{font-family:var(--display);font-weight:200;text-transform:uppercase;letter-spacing:-.01em;line-height:.98;font-size:clamp(44px,9vw,104px);margin:18px 0 22px}
+.hero h1 .a{color:#fff;text-shadow:0 2px 24px rgba(169,159,224,.55)}
+.hero h1 .b{background:linear-gradient(90deg,var(--pink),var(--lilac) 55%,var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-family:var(--display);font-weight:400;font-size:22px}
+.lede{max-width:62ch;margin-top:14px;color:var(--soft);font-size:17px}
+</style>
+<div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+<header class="wrap hero">
+  <p class="eyebrow">Personal README</p>
+  <h1><span class="a">Working with</span><br><span class="b">Daisy Le</span></h1>
+  <p class="role">Software Engineer, Livefront</p>
+  <p class="lede">I build and modernize enterprise applications end to end, from database schema and REST APIs to the UI, along with the authentication, security, and CI/CD that keep them production-ready.</p>
+</header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-bottom:56px}
+.fact{background:var(--card);border:1px solid #fff;border-radius:18px;padding:18px 20px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.fact p:last-child{margin-top:6px;font-weight:500;font-size:15px;overflow-wrap:anywhere}
+@media (max-width:860px){.facts{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.facts{grid-template-columns:1fr}}
+</style>
+<section class="wrap facts" aria-label="At a glance">
+  <div class="fact"><p class="eyebrow">Core stack</p><p>Next.js, TypeScript, React, Java and Spring Boot, Azure</p></div>
+  <div class="fact"><p class="eyebrow">Based in</p><p>Dallas, TX</p></div>
+  <div class="fact"><p class="eyebrow">Reach me</p><p><a href="mailto:daisy.le@livefront.com">daisy.le@livefront.com</a><br><a href="https://linkedin.com/in/daisyy-le/">linkedin.com/in/daisyy-le</a></p></div>
+</section>
+
+<style>
+.part{padding:40px 0 24px}
+.part h2{font-family:var(--display);font-weight:200;text-transform:uppercase;font-size:clamp(30px,5vw,52px);line-height:1.05;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.group{padding-top:32px}
+.group h3{font-family:var(--display);font-weight:400;font-size:24px;margin:4px 0 16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid #fff;border-radius:18px;padding:22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:start}
+.card h4{font-family:var(--display);font-weight:500;font-size:18px;line-height:1.3;margin-bottom:8px}
+.card p{color:var(--soft);font-size:15px;grid-column:1/-1}
+.dot{display:block;width:10px;height:10px;border-radius:50%;margin-top:7px;background:var(--pink);box-shadow:0 0 14px var(--pink)}
+.dot.s{background:var(--sky);box-shadow:0 0 14px var(--sky)}
+.dot.l{background:var(--lilac);box-shadow:0 0 14px var(--lilac)}
+@media (max-width:860px){.cards,.cards.two{grid-template-columns:1fr}}
+</style>
+<main class="wrap">
+<section class="part">
+  <h2>How to work with me</h2>
+  <div class="group">
+    <p class="eyebrow">Working together</p>
+    <h3>What makes collaboration easy</h3>
+    <div class="cards two">
+      <div class="card"><span class="dot"></span><h4>Lead with the conclusion</h4><p>Give me the answer or the ask first, then the supporting detail. I will do the same for you.</p></div>
+      <div class="card"><span class="dot"></span><h4>Flag issues early</h4><p>Tell me about risks and bad news as soon as you see them. I would rather hear it rough and early than polished and late.</p></div>
+      <div class="card"><span class="dot"></span><h4>Go async by default</h4><p>Send a clear written message first. Book a meeting only when a decision needs live discussion.</p></div>
+      <div class="card"><span class="dot"></span><h4>Bring a recommendation</h4><p>When you bring me a problem, bring your proposed option too, even if it is a rough one.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="part">
+  <h2>What drives me</h2>
+  <div class="group">
+    <p class="eyebrow">Motivation</p>
+    <h3>Why I do this work</h3>
+    <div class="cards">
+      <div class="card"><span class="dot s"></span><h4>Solving messy problems</h4><p>I like turning an ambiguous client need into something clear, structured, and shippable.</p></div>
+      <div class="card"><span class="dot s"></span><h4>Building things people use</h4><p>I care about adoption and real outcomes, not deliverables that sit on a shelf.</p></div>
+      <div class="card"><span class="dot s"></span><h4>Learning new tools</h4><p>New technology energizes me, especially AI tooling that I can apply to real work.</p></div>
+    </div>
+  </div>
+  <div class="group">
+    <p class="eyebrow">Values</p>
+    <h3>What I value</h3>
+    <div class="cards two">
+      <div class="card"><span class="dot s"></span><h4>Directness</h4><p>Say what you mean, kindly and plainly. Nobody should have to read between the lines.</p></div>
+      <div class="card"><span class="dot s"></span><h4>Ownership</h4><p>Do what you said you would do, and say so early if you cannot. I hold myself to the same standard.</p></div>
+      <div class="card"><span class="dot s"></span><h4>Quality and rigor</h4><p>Get the details right, check the facts, and cite the source.</p></div>
+      <div class="card"><span class="dot s"></span><h4>Efficiency</h4><p>Respect people's time with short meetings, clear agendas, and no busywork.</p></div>
+    </div>
+  </div>
+  <div class="group">
+    <p class="eyebrow">Strengths</p>
+    <h3>What to come to me for</h3>
+    <div class="cards two">
+      <div class="card"><span class="dot s"></span><h4>End-to-end delivery</h4><p>I own features independently across schema, API, and UI, including inside large production codebases.</p></div>
+      <div class="card"><span class="dot s"></span><h4>AI-assisted delivery</h4><p>I have built an AI delivery pipeline for a team, which turns meeting transcripts into a structured requirements vault, with Claude Code skills for ticket scaffolding and multi-agent pull request review.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="part">
+  <h2>Where friction shows up</h2>
+  <div class="group">
+    <p class="eyebrow">Struggles</p>
+    <h3>Where I struggle</h3>
+    <div class="cards two">
+      <div class="card"><span class="dot l"></span><h4>Vague requests</h4><p>I slow down when the goal or the owner is unclear. Give me context and a definition of done.</p></div>
+      <div class="card"><span class="dot l"></span><h4>Context switching</h4><p>Frequent interruptions cost me focus. Batch your questions where you can.</p></div>
+      <div class="card"><span class="dot l"></span><h4>Over-polishing</h4><p>I can spend too long refining. Tell me when good enough is the right bar.</p></div>
+      <div class="card"><span class="dot l"></span><h4>Saying no</h4><p>I tend to take on too much. Ask me directly about my capacity.</p></div>
+    </div>
+  </div>
+  <div class="group">
+    <p class="eyebrow">Triggers</p>
+    <h3>What pushes my buttons</h3>
+    <div class="cards two">
+      <div class="card"><span class="dot l"></span><h4>Meetings without a purpose</h4><p>No agenda, no decision, or something that could have been a message.</p></div>
+      <div class="card"><span class="dot l"></span><h4>Late surprises</h4><p>Finding out about a known risk or a change at the last minute.</p></div>
+      <div class="card"><span class="dot l"></span><h4>Filler and hedging</h4><p>Long preambles, vague answers, or praise in place of substance.</p></div>
+      <div class="card"><span class="dot l"></span><h4>Unverified claims</h4><p>Statements presented as fact that nobody checked.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+main{padding-bottom:64px}
+</style>
+</body>
+</html>
